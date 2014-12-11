@@ -4,9 +4,8 @@ Welcome to the IETF MPLS-TE YANG model wiki.
 ### How to pull
 You can download the yang code in a tar ball or zip bundle:
 
-[Tarball](https://github.com/ietf-mpls-yang/te/tarball/master)
-
-[Zip](https://github.com/ietf-mpls-yang/te/zipball/master)
+* [Tarball](https://github.com/ietf-mpls-yang/te/tarball/master)
+* [Zip](https://github.com/ietf-mpls-yang/te/zipball/master)
 
 
 ```
