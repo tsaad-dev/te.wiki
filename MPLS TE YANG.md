@@ -1,8 +1,12 @@
-### Welcome to MPLS-TE YANG Model.
+### MPLS-TE YANG Model.
+Welcome to the IETF MPLS-TE YANG model wiki.
 
-To download the modules:
+### How to pull
+You can download the yang code in a tar ball or zip bundle:
 [Tarball](https://github.com/ietf-mpls-yang/te/tarball/master)
+
 [Zip](https://github.com/ietf-mpls-yang/te/zipball/master)
+
 
 ```
 $ cd your_repo_root/repo_name
