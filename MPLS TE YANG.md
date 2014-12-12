@@ -3,12 +3,12 @@
 
 ### MPLS-TE YANG Model.
 Welcome to the IETF MPLS-TE YANG model wiki.
-
-### Meetings:
 * MPLS-TE YANG meeting #2 Wednesday 12/10 @ 7:00pm EST
 * Project page: http://ietf-mpls-yang.github.io/te/
 
-#### Meeting Summary
+### Meetings:
+#### Meeting 2
+##### Meeting Summary
 * team progressed with TE link data model
    1. In addition to the reference models (non-final), the following models were created and checked-in:
      - ietf-mpls-te.yang
@@ -42,7 +42,7 @@ Welcome to the IETF MPLS-TE YANG model wiki.
     a. Need to be able to enable RSVP on interface for non-TE (e.g. IPv4 flows)
     b. May require defining module in ietf-rsvp.yang. Module ietf-mpls-te-rsvp.yang can import
 		
-AIs: to send email to alias and ask for WG-chair's thoughts on expanding scope to include ietf-rsvp.yang module
+* AIs: to send email to alias and ask for WG-chair's thoughts on expanding scope to include ietf-rsvp.yang module
 
 ### How to pull
 You can download the yang code in a tar ball or zip bundle:
