@@ -4,6 +4,16 @@
 ***
 Welcome to the IETF MPLS-TE YANG model wiki.
 
+### Meeting Information:
+* Meeting 1 - Every other Thursday, starting 12/10
+Meeting Number: 302215356
+Webex: [URL](https://cisco.webex.com/cisco/j.php?MTID=m20ccab84833735853237ba215850dcfb)
+
+* Meeting 2 - Every other Wednesday, starting 12/04
+Meeting Number: 201725919
+Webex: [URL](https://cisco.webex.com/cisco/j.php?MTID=md83842d63acdd3a854b2a991798f84ae)
+
+
 ### Past Meetings:
 #### Meeting 2 - Wednesday 12/10 @ 7:00pm EST
 ##### Meeting Summary
