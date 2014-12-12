@@ -43,11 +43,8 @@ Welcome to the IETF MPLS-TE YANG model wiki.
 * AIs: to send email to alias and ask for WG-chair's thoughts on expanding scope to include ietf-rsvp.yang module
 
 ### Meetings:
-#### Meeting 1 - Thursday 12/4
+#### Meeting 1 - Thursday 12/4 @ 7:00pm EST
 ##### Meeting Summary
-Attendees:
-Santosh Esale <sesale@juniper.net>; Rakesh Gandhi (rgandhi) <rgandhi@cisco.com>; Robert Sawaya (rsawaya) <rsawaya@cisco.com>; Matt Hartley (mhartley) <mhartley@cisco.com>; lizhenbin@huawei.com <lizhenbin@huawei.com>; zengxinzong@huawei.com <zengxinzong@huawei.com>; xufeng.liu@ericsson.com <xufeng.liu@ericsson.com>; dhruv.dhody@huawei.com <dhruv.dhody@huawei.com>; Vero Zheng <vero.zheng@huawei.com>; Sam Aldrin <aldrin.ietf@gmail.com>; Vishnu Pavan Beeram <vbeeram@juniper.net>; jescia.chenxia@huawei.com <jescia.chenxia@huawei.com>; Zafar Ali (zali) <zali@cisco.com>; Lou Berger <lberger@labn.net>; George Swallow (swallow) <swallow@cisco.com>; Shah, Himanshu <hshah@ciena.com>; VICTOR LOPEZ ALVAREZ <victor.lopezalvarez@telefonica.com>
-
 A group of us (from above) met on Thursday 12/4 for the first time to discuss MPLS TE YANG model. Below are minutes/notes. Next meeting is scheduled for next Wednesday 12/10.
 
 * Next steps/AIs:
