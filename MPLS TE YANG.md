@@ -1,13 +1,11 @@
 
 ***
-
-### MPLS-TE YANG Model.
+## MPLS-TE YANG Model.
+***
 Welcome to the IETF MPLS-TE YANG model wiki.
-* MPLS-TE YANG meeting #2 Wednesday 12/10 @ 7:00pm EST
-* Project page: http://ietf-mpls-yang.github.io/te/
 
-### Meetings:
-#### Meeting 2
+### Past Meetings:
+#### Meeting 2 - Wednesday 12/10 @ 7:00pm EST
 ##### Meeting Summary
 * team progressed with TE link data model
    1. In addition to the reference models (non-final), the following models were created and checked-in:
