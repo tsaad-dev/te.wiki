@@ -40,17 +40,14 @@ ietf-te-rsvp.yang
 ietf-rsvp
 
 4. Pavan: Should TE links be configured under a routing instance?
-   - links can be configured for multiple routing protocols
-   - Consider the case when running the same TE link under multiple routing instance
-       ** If TE link configuration is under the routing instance, the TE link attributes may have to be replicated under each routing instance
-       ** Alternatively, TE link attributes can be configured once (decoupled from routing instance) and have the TE link refernced under each routing instance
+   - consider the case where same TE link can co-exist under multiple routing instances
+       ** TE link attributes may have to be replicated under each routing instance?
+  - consider sending email to rtg-yang for suggestions
 
-- layered topologies
+5. layered topologies
 - to review the base netmod-routing-cfg instances --
 Susan: investigate drawbacks of putting the links/interface list under the routing instance.
 Susan: PBR for TE.
-
-
 #### Meeting 2 - Wednesday 12/10 @ 7:00pm EST
 ##### Meeting Summary
 * team progressed with TE link data model
