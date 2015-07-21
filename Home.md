@@ -1,8 +1,26 @@
-
 ***
 ## MPLS-TE YANG Model.
 ***
 Welcome to the IETF MPLS-TE YANG model wiki.
+
+### IETF93 TE team meeting with Open-config MPLS consolidated team:
+Minutes:
+RSVP Refresh reduction yang grouping – how this maps to juniper config. Ina to send config snippets for this mapping.
+RSVP statistics (packet counters, errors, etc.) do not map well into Juniper existing model – should we split into core and extended? What is the Juniper behaviour for not supported stats today if IETF Yang model grouping is used. Protocol messages, hello stats, error stats.  Ina to send the list of stats Google cares about to Pavan.
+Plan is to start importing grouping from IETF model into openconfig model as next steps.
+Vendor should provide deviations from the IETF model for each grouping item.
+Auto-tunnel: Option 1: Auto-tunnel at the same branch as static tunnels. Rejected by router if management tries to change the config , Option2: automatic-tunnels separate branch  (hierarchy) – read only config. Ina to socialize internally and provide feedbacks.
+Templates: Option 1. Create a template, applied to the container (like apply groups). If template changes, actual config of the tunnel not changes. Option 2. if template changes, tunnel is affected. Option 3. if user changes the template and some tunnel is using it, we reject the config. Ina: option3 is no-go. Transport vendors support option1 – apply once and forget it. Ina to talk to BGP guys and get back.
+Openconfig MPLS model covers MPLS data-plane.
+For now, openconfig and IETF will continue to have different hierarchies. This will be revisited later on.
+Refactor hierarchy to augment the RSVP for the tunnels instead of choice for RSVP and SR, as someone can enable both on the same tunnel and need to prevent that.
+Openconfig does not care about TP tunnels at this time.
+Openconfig has defined optical module.
+Openconfig will use the same MPLS model for the static LSPs. This is already in the published draft.
+With LDP model, we are in good shape. Need to adapt to openconfig way for config/state and we are good to go.
+Meeting on 3 weeks as followup. Send Doodle poll for the meeting.
+
+
 
 ### Meeting Information:
 * Meeting A - Every other Thursday, starting 12/10
