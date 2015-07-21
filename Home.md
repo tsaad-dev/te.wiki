@@ -3,7 +3,7 @@
 ***
 Welcome to the IETF MPLS-TE YANG model wiki.
 
-### IETF93 TE team meeting with Open-config MPLS consolidated team:
+### IETF93 -- Multi-vendor team meeting with Open-config MPLS consolidated team:
 Minutes:
 * RSVP Refresh reduction yang grouping – how this maps to juniper config. Ina to send config snippets for this mapping.
 * RSVP statistics (packet counters, errors, etc.) do not map well into Juniper existing model – should we split into core and extended? What is the Juniper behaviour for not supported stats today if IETF Yang model grouping is used. * Protocol messages, hello stats, error stats.  Ina to send the list of stats Google cares about to Pavan.
